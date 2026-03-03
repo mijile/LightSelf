@@ -1,0 +1,67 @@
+# Unity 自动生成的文件
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+
+# Unity 项目设置和资产文件
+# 注意：某些文件可能需要根据项目类型调整
+*.asset
+*.meta
+
+# 自动生成的 Visual Studio / MonoDevelop 文件
+ExportedObj/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.opendb
+*.VC.db
+
+# Unity3D 生成的临时文件
+*.apk
+*.unitypackage
+
+# OS 生成的临时文件
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Visual Studio Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# JetBrains Rider
+.idea/
+*.iws
+
+# Visual Studio
+.vs/
+
+# 日志文件
+*.log
+
+# 崩溃报告
+[Cc]rash[Rr]eports/
+
+# 打包输出目录
+/[Aa]ssets/[Aa]ssetStoreTools*
+/[Pp]ackages/
+/[Pp]rojectSettings/Packages/

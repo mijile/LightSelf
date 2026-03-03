@@ -1,0 +1,4 @@
+repository "LightSelf@ddme@cloud.cn"
+  path "/"
+    br "/main"
+    co "/main"
